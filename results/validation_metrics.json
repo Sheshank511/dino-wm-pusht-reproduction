@@ -1,0 +1,30 @@
+{
+  "experiment": "DINO-WM PushT partial reproduction",
+  "training_epochs": 2,
+  "validation_windows": 212,
+  "visual_latent_prediction": {
+    "model_mse": 0.137201,
+    "persistence_mse": 0.335071,
+    "aggregate_mse_improvement_percent": 59.05,
+    "per_window_mean_improvement_percent": 57.71,
+    "bootstrap_95_ci_percent": [55.70, 59.57],
+    "cosine_similarity": 0.987804,
+    "persistence_cosine_similarity": 0.970477
+  },
+  "action_ablation": {
+    "actual_actions_mse": 0.137201,
+    "zero_actions_mse": 0.277683,
+    "shuffled_actions_mse": 0.292640,
+    "zero_vs_actual_mean_mse_improvement": 0.140483,
+    "zero_vs_actual_bootstrap_95_ci": [0.130375, 0.150992],
+    "shuffled_vs_actual_mean_mse_improvement": 0.155439,
+    "shuffled_vs_actual_bootstrap_95_ci": [0.141694, 0.169562]
+  },
+  "limitations": [
+    "Two training epochs only",
+    "Evaluation on 212 sampled validation windows",
+    "No RGB decoder",
+    "No long-horizon prediction evaluation",
+    "No closed-loop planning or control evaluation"
+  ]
+}

@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+*.pth
+*.pt
+*.ckpt
+data/
+datasets/
+checkpoints/
+wandb/
+.venv/
+venv/
